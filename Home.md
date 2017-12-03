@@ -1,8 +1,8 @@
 需求：     
-http/https获取信息 OK
-shell实现输入联想功能
-ssh远程与本地通讯
-...
+http/https获取信息 OK  
+shell实现输入联想功能  
+ssh远程与本地通讯  
+...  
 
 约束： 速度快，占用资源少，稳定有效。
 
